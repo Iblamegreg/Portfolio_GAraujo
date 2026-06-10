@@ -7,7 +7,7 @@ const projects = [
     title: 'EPN Accesible',
     description: 'Sistema web informativo sobre accesibilidad en la Escuela Politécnica Nacional. Desarrollado de forma académica en equipo bajo metodología Scrum.',
     image: epnaccesible,
-    tags: ['HTML', 'CSS', 'JavaScript', 'Trabajo en equipo'],
+    tags: ['HTML', 'CSS', 'Trabajo en equipo'],
     github: '#',
     demo: 'https://epnaccesible.netlify.app/',
   },

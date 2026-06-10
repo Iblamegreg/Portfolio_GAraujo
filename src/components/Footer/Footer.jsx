@@ -10,7 +10,7 @@ const Footer = () => {
           <div className="footer__brand">
             <span className="footer__logo">Iblame<span>greg</span></span>
             <p className="footer__tagline">
-              Construyendo el futuro,<br />una línea de código a la vez.
+              Mi código no funciona, no tengo idea de por qué. <br />Mi código sí funciona, no tengo idea de por qué.
             </p>
           </div>
 

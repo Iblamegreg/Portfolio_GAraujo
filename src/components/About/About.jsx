@@ -58,7 +58,7 @@ const About = () => {
 
             <div className="about__chips-label">Tecnologías que manejo</div>
             <div className="about__chips">
-              {['Java', 'React', 'Python', 'C++', 'MySQL', 'Git', 'Spring Boot', 'Node.js'].map(t => (
+              {['Java', 'React', 'Python', 'C++', 'MySQL', 'Git', 'Node.js'].map(t => (
                 <span className="about__chip" key={t}>{t}</span>
               ))}
             </div>

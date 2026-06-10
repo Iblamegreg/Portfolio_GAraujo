@@ -4,7 +4,7 @@ const skillGroups = [
   {
     category: 'Frontend',
     icon: '◈',
-    skills: ['HTML', 'CSS', 'JavaScript', 'React'],
+    skills: ['HTML', 'CSS', 'React'],
   },
   {
     category: 'Backend',
