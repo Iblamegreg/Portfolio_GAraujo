@@ -1,16 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;600;700;900&display=swap');
 
 :root {
-  --neon: #CCFF00;
-  --neon-dim: rgba(204, 255, 0, 0.12);
-  --dark: #0F0F0F;
-  --mid: #141414;
-  --card: #1C1C1C;
-  --card-hover: #222222;
+  --accent: #FFFFFF;
+  --accent-dim: rgba(255, 255, 255, 0.07);
+  --dark: #080808;
+  --mid: #111111;
+  --card: #191919;
+  --card-hover: #202020;
   --white: #F0F0F0;
-  --gray: #888888;
-  --gray-light: #AAAAAA;
-  --border: #2A2A2A;
+  --gray: #555555;
+  --gray-light: #999999;
+  --border: #282828;
 }
 
 *,
@@ -53,24 +53,24 @@ body {
 }
 
 .btn--primary {
-  background-color: var(--neon);
+  background-color: var(--white);
   color: var(--dark);
-  border-color: var(--neon);
+  border-color: var(--white);
 }
 
 .btn--primary:hover {
   background-color: transparent;
-  color: var(--neon);
+  color: var(--white);
 }
 
 .btn--outline {
   background-color: transparent;
-  color: var(--neon);
-  border-color: var(--neon);
+  color: var(--white);
+  border-color: var(--white);
 }
 
 .btn--outline:hover {
-  background-color: var(--neon);
+  background-color: var(--white);
   color: var(--dark);
 }
 
@@ -86,8 +86,8 @@ body {
   font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: var(--neon);
+  letter-spacing: 0.18em;
+  color: var(--gray-light);
   margin-bottom: 0.75rem;
 }
 
@@ -108,15 +108,15 @@ body {
 }
 
 .section-title span {
-  color: var(--neon);
+  -webkit-text-stroke: 1.5px var(--white);
+  -webkit-text-fill-color: transparent;
 }
 
 .section-line {
-  width: 50px;
-  height: 3px;
-  background-color: var(--neon);
-  margin: 1rem auto 0;
-  border-radius: 2px;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--white), transparent);
+  margin: 1.2rem auto 0;
 }
 
 /* ── Fade-in animation ── */
